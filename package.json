@@ -1,0 +1,12 @@
+{
+  "name": "github-profile-cards",
+  "private": true,
+  "type": "module",
+  "scripts": { "fetch": "node profile/fetch.mjs", "render": "node profile/render.mjs" },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.2.8",
+    "sharp": "0.34.4",
+    "simple-icons": "15.16.0",
+    "subset-font": "2.4.0"
+  }
+}

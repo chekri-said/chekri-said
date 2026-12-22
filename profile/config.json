@@ -1,0 +1,25 @@
+{
+  "username": "chekri-said",
+  "name": "SAID",
+  "role": "Junior full-stack web developer",
+  "location": "Meknès, Morocco",
+  "photo": "avatar.jpg",
+  "accent": "red",
+  "about": [
+    { "message": "build LearnOva, a sharing platform for students", "date": "now" },
+    { "message": "look for a full-stack internship", "date": "now" },
+    { "message": "earn AI Fluency certificate", "date": "Dec 2026" },
+    { "message": "start full-stack development at OFPPT", "date": "2025" }
+  ],
+  "stack": ["HTML5", "CSS", "JavaScript", "React", "PHP", "MySQL", "Python", "Node.js", "Express", "Three.js", "GSAP", "Git", "GitHub"],
+  "projects": [
+    { "name": "LearnOva", "link": "https://csaid.vercel.app/projects", "description": "Discover, save, rate and share courses, PDFs and links.", "language": "PHP", "tags": ["MySQL", "in development"] },
+    { "name": "Hifd", "link": "https://csaid.vercel.app/projects", "description": "An app made to stay close to your loved ones.", "language": "", "tags": ["coming soon"] }
+  ],
+  "links": [
+    { "name": "Portfolio", "url": "https://csaid.vercel.app/", "icon": "vercel" },
+    { "name": "GitHub", "url": "https://github.com/chekri-said", "icon": "github" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/said-chekri-c87", "icon": "linkedin" },
+    { "name": "Email", "url": "mailto:chekrisaid87@gmail.com", "icon": "email" }
+  ]
+}

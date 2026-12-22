@@ -62,7 +62,7 @@ const sampleTag = (w, c) => sample ? text(w - 24, 34, 'Sample data', 15, c.sub, 
 /* photo: 40x40, each cell is null (background) or brightness 0..1 */
 async function portrait() {
   if (sharp) try {
-    const { data: px, info } = await sharp(new URL(cfg.photo, dir).pathname).rotate().resize(40, 40, { fit: 'cover', position: sharp.strategy.attention }).removeAlpha().toColourspace('srgb').raw().toBuffer({ resolveWithObject: true });
+    const { data: px, info } = await sharp(await readFile(new URL(cfg.photo, dir))).rotate().resize(40, 40, { fit: 'cover', position: sharp.strategy.attention }).removeAlpha().toColourspace('srgb').raw().toBuffer({ resolveWithObject: true });
     const at = i => [...px.subarray(i * info.channels, i * info.channels + 3)];
     const corners = [at(0), at(39)], lum = p => .299 * p[0] + .587 * p[1] + .114 * p[2];
     const cells = Array.from({ length: 1600 }, (_, i) => corners.some(k => Math.hypot(...at(i).map((v, j) => v - k[j])) < 42) ? null : lum(at(i)));
